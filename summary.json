@@ -1,0 +1,256 @@
+{
+ "project": "P105U PsEditionGap",
+ "date": "2026-12-25",
+ "frame_sha256": "d6172303be0a09614818dc8c87033e43914488aef8065293f2dddfd862e296ff",
+ "pilot": {
+  "mode": "pilot",
+  "frame_n": 10000,
+  "n": 240,
+  "eligible": 238,
+  "leaf": {
+   "declared": 52,
+   "unresolved": 173,
+   "tag_only": 5,
+   "fetch_error": 2,
+   "floor_only": 8
+  },
+  "headline_k": 173,
+  "headline_unweighted": 0.726890756302521,
+  "headline_weighted": 0.7257575757575758,
+  "headline_ci95_fpc": [
+   0.6730711244749137,
+   0.778444027040238
+  ],
+  "strata": [
+   {
+    "stratum": 0,
+    "k": 13,
+    "n": 22,
+    "rate": 0.5909090909090909
+   },
+   {
+    "stratum": 1,
+    "k": 9,
+    "n": 24,
+    "rate": 0.375
+   },
+   {
+    "stratum": 2,
+    "k": 14,
+    "n": 24,
+    "rate": 0.5833333333333334
+   },
+   {
+    "stratum": 3,
+    "k": 20,
+    "n": 24,
+    "rate": 0.8333333333333334
+   },
+   {
+    "stratum": 4,
+    "k": 22,
+    "n": 24,
+    "rate": 0.9166666666666666
+   },
+   {
+    "stratum": 5,
+    "k": 22,
+    "n": 24,
+    "rate": 0.9166666666666666
+   },
+   {
+    "stratum": 6,
+    "k": 23,
+    "n": 24,
+    "rate": 0.9583333333333334
+   },
+   {
+    "stratum": 7,
+    "k": 17,
+    "n": 24,
+    "rate": 0.7083333333333334
+   },
+   {
+    "stratum": 8,
+    "k": 18,
+    "n": 24,
+    "rate": 0.75
+   },
+   {
+    "stratum": 9,
+    "k": 15,
+    "n": 24,
+    "rate": 0.625
+   }
+  ],
+  "authors_headline": 150,
+  "top_author": [
+   "CData Software Inc.",
+   7
+  ],
+  "excl_top_author_weighted": 0.7227743271221534,
+  "active_k": 21,
+  "active_n": 62,
+  "active_rate": 0.3387096774193548,
+  "track_b_k": 1,
+  "track_b_n": 128,
+  "track_b_rate": 0.0078125,
+  "track_b_unresolved_overlap": 1,
+  "manski": [
+   0.7208333333333333,
+   0.7291666666666666
+  ],
+  "declared_rate": 0.2184873949579832,
+  "tag_rate": 0.23949579831932774,
+  "floor_rate": 0.0546218487394958,
+  "saturated_downloads": 0,
+  "gates": {
+   "frame": true,
+   "eligible": true,
+   "errors": true,
+   "headline": true,
+   "authors": true,
+   "excl_top": true,
+   "active": true
+  },
+  "pilot_pass": true
+ },
+ "main": {
+  "mode": "main",
+  "frame_n": 10000,
+  "n": 1200,
+  "eligible": 1192,
+  "leaf": {
+   "declared": 264,
+   "unresolved": 838,
+   "tag_only": 33,
+   "fetch_error": 8,
+   "floor_only": 57
+  },
+  "headline_k": 838,
+  "headline_unweighted": 0.7030201342281879,
+  "headline_weighted": 0.7028272051975941,
+  "headline_ci95_fpc": [
+   0.6793419621642623,
+   0.7263124482309259
+  ],
+  "strata": [
+   {
+    "stratum": 0,
+    "k": 69,
+    "n": 117,
+    "rate": 0.5897435897435898
+   },
+   {
+    "stratum": 1,
+    "k": 50,
+    "n": 120,
+    "rate": 0.4166666666666667
+   },
+   {
+    "stratum": 2,
+    "k": 70,
+    "n": 118,
+    "rate": 0.5932203389830508
+   },
+   {
+    "stratum": 3,
+    "k": 90,
+    "n": 120,
+    "rate": 0.75
+   },
+   {
+    "stratum": 4,
+    "k": 89,
+    "n": 119,
+    "rate": 0.7478991596638656
+   },
+   {
+    "stratum": 5,
+    "k": 93,
+    "n": 120,
+    "rate": 0.775
+   },
+   {
+    "stratum": 6,
+    "k": 101,
+    "n": 119,
+    "rate": 0.8487394957983193
+   },
+   {
+    "stratum": 7,
+    "k": 100,
+    "n": 119,
+    "rate": 0.8403361344537815
+   },
+   {
+    "stratum": 8,
+    "k": 94,
+    "n": 120,
+    "rate": 0.7833333333333333
+   },
+   {
+    "stratum": 9,
+    "k": 82,
+    "n": 120,
+    "rate": 0.6833333333333333
+   }
+  ],
+  "authors_headline": 604,
+  "top_author": [
+   "Microsoft Corporation",
+   31
+  ],
+  "excl_top_author_weighted": 0.7192883608048084,
+  "active_k": 128,
+  "active_n": 344,
+  "active_rate": 0.37209302325581395,
+  "track_b_k": 15,
+  "track_b_n": 667,
+  "track_b_rate": 0.022488755622188907,
+  "track_b_unresolved_overlap": 15,
+  "manski": [
+   0.6983333333333334,
+   0.705
+  ],
+  "declared_rate": 0.2214765100671141,
+  "tag_rate": 0.24916107382550334,
+  "floor_rate": 0.10151006711409397,
+  "saturated_downloads": 0
+ },
+ "sensitivities": {
+  "declared_only_unresolved": 0.7785234899328859,
+  "tag_only_unresolved": 0.7508389261744967,
+  "floor51_unresolved": 0.5906040268456376,
+  "core_discoverable": 0.2751677852348993,
+  "desktop_only_declared": 0.016778523489932886,
+  "both_declared": 0.16610738255033558,
+  "core_only_declared": 0.03859060402684564,
+  "published_ge2025": {
+   "k": 128,
+   "n": 344,
+   "rate": 0.37209302325581395
+  },
+  "published_lt2020": {
+   "k": 325,
+   "n": 347,
+   "rate": 0.9365994236311239
+  }
+ },
+ "pilot_main_overlap": 44,
+ "audit": {
+  "n": 80,
+  "agree": 80,
+  "cp95_upper_error": 0.036754197779982345
+ },
+ "track_b_cmdlets": {
+  "Write-EventLog": 2,
+  "New-EventLog": 1,
+  "Get-WmiObject": 43,
+  "Get-EventLog": 13,
+  "Invoke-WmiMethod": 3,
+  "Remove-WmiObject": 1,
+  "New-WebServiceProxy": 1,
+  "ConvertFrom-String": 1
+ }
+}

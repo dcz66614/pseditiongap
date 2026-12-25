@@ -1,0 +1,90 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}\usepackage{graphicx}\usepackage{hyperref}\usepackage{booktabs}
+\title{PsEditionGap: Most Top PowerShell Gallery Modules Do Not Declare Their Edition}
+\author{P105U}\date{2026-12-25}
+\begin{document}\maketitle
+\begin{abstract}
+PowerShell modules declare edition compatibility through the
+\texttt{CompatiblePSEditions} manifest key (Desktop/Core), Gallery
+\texttt{PSEdition\_*} tags, or implicitly through a
+\texttt{PowerShellVersion} floor of 6.0 or higher. Microsoft states
+modules without edition tags are considered Desktop, and Core
+discovery uses \texttt{Find-Module -Tag PSEdition\_Core}. We audit
+the top 10,000 latest stable modules on PowerShell Gallery by
+download rank. In a stratified sample of 1,200 (1,192 eligible),
+\textbf{70.28\%} (95\% FPC CI 67.93--72.63\%) are unresolved: no
+declaration, no tag, no Core floor. Among modules published since
+2025 the rate is 37.21\%; before 2020 it is 93.66\%. This is a
+declaration and discovery gap, not evidence that unresolved modules
+fail on PowerShell 7.
+\end{abstract}
+\section{Introduction}
+Windows PowerShell 5.1 (Desktop) and PowerShell 7 (Core) differ in
+cmdlets, APIs and platforms. The manifest key
+\texttt{CompatiblePSEditions} exists since 5.1; unset means null.
+Gallery discovery, however, is tag-driven, and untagged modules are
+treated as Desktop. A module that works on Core but declares nothing
+is invisible to Core-tag search, while a Desktop-only module that
+declares nothing looks identical. We measure how common that
+ambiguity is among the most-downloaded modules, and ship a
+zero-PowerShell CLI to check any module.
+\section{Method}
+Frame: Gallery OData v2, latest stable, \texttt{PSModule} tag,
+ordered by download count, top 10,000, frozen 2026-12-25
+(sha256 in summary.json). Pilot: stratified by rank decile,
+$n=240$, seed 10581, pre-registered gates (headline $\ge$15\%,
+active $\ge$10\%, authors $\ge$20, excl.\ top author $\ge$12\%,
+errors $\le$5\%). Pilot weighted headline was 72.58\%, active
+33.87\%, all gates passed. Main: stratified $n=1{,}200$ (120 per
+decile; overlap with pilot 44, disclosed). Manifest text was read
+from Gallery Content pages and parsed statically with
+comment/string awareness; no package was unpacked or executed.
+Leaf classes: declared, tag-only, floor-only, unresolved,
+fetch error. Track B (secondary) scans the root \texttt{.psm1} for
+unguarded removed cmdlets (WMI v1, EventLog, snap-ins,
+\texttt{ConvertFrom-String}, \texttt{New-WebServiceProxy}).
+Manual audit: 80 cases across leaf classes, hand-read excerpts,
+80/80 agree (single annotator, LLM-assisted; CP95 upper error
+3.68\%).
+\section{Results}
+\begin{table}[h]\centering
+\begin{tabular}{lrr}\toprule
+Leaf & $k$ & \% eligible\\\midrule
+Unresolved & 838 & 70.30\\
+Declared & 264 & 22.15\\
+Tag only & 33 & 2.77\\
+Floor only & 57 & 4.78\\\bottomrule
+\end{tabular}\caption{Main sample, eligible $n=1{,}192$ (8 fetch errors).}
+\end{table}
+Frame-weighted headline 70.28\% (FPC CI 67.93--72.63\%); Manski
+bounds over fetch errors 69.83--70.50\%. Rank deciles range from
+41.67\% (second decile, dense in AWS/Azure family modules that
+declare) to 84.87\%. Headline spans 604 authors; excluding the
+largest (Microsoft, 31) gives 71.93\%, so this is not one vendor.
+Declared modules split both-editions 16.61\%, Core-only 3.86\%,
+Desktop-only 1.68\%. Core-discoverable by any route: 27.52\%.
+Sensitivities: declaration-only unresolved 77.85\%, tag-only
+75.08\%, treating a 5.1 floor as resolution 59.06\%.
+Track B: 15/667 root scripts (2.25\%) call removed cmdlets
+unguarded, all 15 in unresolved modules; \texttt{Get-WmiObject}
+dominates. Track B is a lower bound (root file only).
+\begin{figure}[h]\centering\includegraphics[width=\textwidth]{../figures/fig1.pdf}
+\caption{Unresolved rate by download-rank decile and leaf classes.}\end{figure}
+\section{Discussion}
+The gap is largely historical (93.66\% pre-2020) but persists in
+current publishing (37.21\% since 2025). Because Gallery
+auto-derives edition tags from declarations, tag-only rescue is
+rare (2.77\%). The cheapest fix is one manifest line; the CLI
+(\texttt{ps-edition-gap}, exit 1 unresolved / 0 resolved / 2 error)
+lets maintainers and consumers check without PowerShell.
+Limitations: top-10,000 frame only; latest stable versions;
+static parse of manifest text (dynamic expressions beyond literal
+Desktop/Core would be missed; audit found none in 80);
+Track B root-file only; declaration absence does not imply
+incompatibility.
+\section*{Sources}
+Microsoft Learn, Modules with compatible PowerShell Editions;
+Package metadata values that impact the PowerShell Gallery UI;
+about\_Module\_Manifests (all read 2026-12-25).
+PowerShell Gallery OData v2 and Content pages (2026-12-25).
+\end{document}

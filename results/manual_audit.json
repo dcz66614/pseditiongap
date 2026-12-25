@@ -1,0 +1,1020 @@
+{
+ "n": 80,
+ "agree": 80,
+ "cp95_upper_error": 0.036754197779982345,
+ "cases": [
+  {
+   "id": "ExchangeBuild",
+   "version": "1.0.6",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": null,
+   "tags": [],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'ExchangeBuild'\nModuleVersion  \u00a0  =  \u00a0  '1.0.6'\n# CompatiblePSEditions = @()\n# PowerShellVersion = ''\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=None, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "Az.ApplicationMonitor",
+   "version": "2.0.0",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": null,
+   "tags": [],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'content\\PowerShell\\Microsoft.ApplicationInsights.Redfield.Configurator.PowerShell.dll'\nModuleVersion  \u00a0  =  \u00a0  '2.0.0'\n# PowerShellVersion = ''\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=None, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "multipass",
+   "version": "0.4",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": null,
+   "tags": [],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'multipass.psm1'\nModuleVersion  \u00a0  =  \u00a0  '0.4'",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=None, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "appdynamics",
+   "version": "1.9.3",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": "5.0",
+   "tags": [],
+   "excerpt": "# If authoring a script module, the RootModule is the name of your .psm1 file\nRootModule  \u00a0  =  \u00a0  'AppDynamics.psm1'\nModuleVersion  \u00a0  =  \u00a0  '1.9.3'\nPowerShellVersion  \u00a0  =  \u00a0  '5.0'",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=5.0, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "pscred",
+   "version": "1.4",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": "5.1",
+   "tags": [],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  '.\\pscred.psm1'\nModuleVersion  \u00a0  =  \u00a0  '1.4'\n# CompatiblePSEditions = @()\nPowerShellVersion  \u00a0  =  \u00a0  '5.1'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=5.1, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "JhcJson",
+   "version": "1.0.1",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": null,
+   "tags": [],
+   "excerpt": "RootModule  \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0  =  \u00a0  'JhcJson'\nModuleVersion  \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0  =  \u00a0  '1.0.1'\n# CompatiblePSEditions = @()\n# PowerShellVersion = ''\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=None, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "GoogleImageSearch",
+   "version": "1.2.1.0",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": "3.0.0.0",
+   "tags": [],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'GoogleImageSearch'\nModuleVersion  \u00a0  =  \u00a0  '1.2.1.0'\n# CompatiblePSEditions = @('Desktop')\nPowerShellVersion  \u00a0  =  \u00a0  '3.0.0.0'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=3.0.0.0, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "cdpath",
+   "version": "2.0.1",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": "5.0",
+   "tags": [],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'cdpath.psm1'\nModuleVersion  \u00a0  =  \u00a0  '2.0.1'\nPowerShellVersion  \u00a0  =  \u00a0  '5.0'\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=5.0, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "poshbot.veeam",
+   "version": "0.2.5",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": null,
+   "tags": [],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  '.\\poshbot.veeam.psm1'\nModuleVersion  \u00a0  =  \u00a0  '0.2.5'\n# CompatiblePSEditions = @()\n# PowerShellVersion = ''\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=None, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "xDSCDomainjoin",
+   "version": "1.2.23",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": null,
+   "tags": [],
+   "excerpt": "# RootModule = ''\nModuleVersion  \u00a0  =  \u00a0  '1.2.23'\n# PowerShellVersion = ''\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=None, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "HPEOneView.630",
+   "version": "6.30.3188.1900",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": "5.1",
+   "tags": [],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'HPEOneView.630.psm1'\nModuleVersion  \u00a0  =  \u00a0  '6.30.3188.1900'\n# CompatiblePSEditions = @()\nPowerShellVersion  \u00a0  =  \u00a0  '5.1'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=5.1, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "RESONEAutomation",
+   "version": "2.6.1",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": null,
+   "tags": [],
+   "excerpt": "RootModule  \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0  =  \u00a0  'RESONEAutomation.psm1'  ;\nModuleVersion  \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0  =  \u00a0  '2.6.1'  ;",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=None, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "WhatIsMyIP",
+   "version": "1.1.0",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": null,
+   "tags": [],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'WhatIsMyIP.psm1'\nModuleVersion  \u00a0  =  \u00a0  '1.1.0'\n# CompatiblePSEditions = @()\n# PowerShellVersion = ''\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=None, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "DownloadSdk",
+   "version": "1.1.149",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": null,
+   "tags": [],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'DownloadSdk.psm1'\nModuleVersion  \u00a0  =  \u00a0  '1.1.149'\n# CompatiblePSEditions = @()\n# PowerShellVersion = ''\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=None, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "PowerShellModuleTools",
+   "version": "0.3",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": null,
+   "tags": [],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'PowerShellModuleTools.psm1'\nModuleVersion  \u00a0  =  \u00a0  '0.3'\n# CompatiblePSEditions = @()\n# PowerShellVersion = ''\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=None, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "CafeSql",
+   "version": "0.1",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": "5.0",
+   "tags": [],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  '.\\CafeSql.psm1'\nModuleVersion  \u00a0  =  \u00a0  '0.1'\nPowerShellVersion  \u00a0  =  \u00a0  '5.0'\nModuleVersion  \u00a0  =  \u00a0  '1.0.116'\nModuleVersion  \u00a0  =  \u00a0  '1.7.4.4'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# CompatiblePSEditions = @()\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=5.0, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "PSAppDeployToolkit",
+   "version": "4.1.8",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": "5.1.14393.0",
+   "tags": [],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'PSAppDeployToolkit.psm1'\nModuleVersion  \u00a0  =  \u00a0  '4.1.8'\n# CompatiblePSEditions = @()\nPowerShellVersion  \u00a0  =  \u00a0  '5.1.14393.0'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=5.1.14393.0, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "VMware.TanzuApplicationService.Utility",
+   "version": "0.2",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": null,
+   "tags": [],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'VMware.TanzuApplicationService.Utility.dll'\nModuleVersion  \u00a0  =  \u00a0  '0.2'\n# CompatiblePSEditions = @()\n# PowerShellVersion = ''\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=None, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "IntelliTect.ResharperNugetSearch",
+   "version": "1.0.0.1",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": "3.0",
+   "tags": [],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  './IntelliTect.ResharperNugetSearch.psm1'\nModuleVersion  \u00a0  =  \u00a0  '1.0.0.1'\n# CompatiblePSEditions = @()\nPowerShellVersion  \u00a0  =  \u00a0  '3.0'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=3.0, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "PSManageService",
+   "version": "0.6",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": null,
+   "tags": [],
+   "excerpt": "RootModule  \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0  =  \u00a0  'PSManageService.psm1'\nModuleVersion  \u00a0\u00a0\u00a0\u00a0\u00a0  =  \u00a0  '0.6'\n# CompatiblePSEditions = @()\n# PowerShellVersion = ''\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=None, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "Dell.PowerStore",
+   "version": "1.2.0.107",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": "5.1",
+   "tags": [],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'Dell.PowerStore.psm1'\nModuleVersion  \u00a0  =  \u00a0  '1.2.0.107'\n# CompatiblePSEditions = @()\nPowerShellVersion  \u00a0  =  \u00a0  '5.1'\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=5.1, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "Invoke-CheckConsistencyVirtualDiskREDFISH",
+   "version": "9.0.0",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": null,
+   "tags": [],
+   "excerpt": "# RootModule = ''\nModuleVersion  \u00a0  =  \u00a0  '9.0.0'\n# CompatiblePSEditions = @()\n# PowerShellVersion = '5.0.0'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=None, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "psCandy",
+   "version": "0.3.3",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": "5.1",
+   "tags": [],
+   "excerpt": "RootModule  \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0  =  \u00a0  'psCandy.psm1'\nModuleVersion  \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0  =  \u00a0  '0.3.3'\nPowerShellVersion  \u00a0\u00a0  =  \u00a0  '5.1'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=5.1, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "PoShLucene",
+   "version": "1.0",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": null,
+   "tags": [],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'PoShLucene.psm1'\nModuleVersion  \u00a0  =  \u00a0  '1.0'\n# CompatiblePSEditions = @()\n# PowerShellVersion = ''\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=None, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "PowerJira",
+   "version": "2.1.0",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": "5.1",
+   "tags": [],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'PowerJira.psm1'\nModuleVersion  \u00a0  =  \u00a0  '2.1.0'\n# CompatiblePSEditions = @()\nPowerShellVersion  \u00a0  =  \u00a0  '5.1'\nModuleVersion  \u00a0  =  \u00a0  \"1.1.0\"  ;\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=5.1, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "ConvertFrom-DataRow",
+   "version": "0.9.2",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": "5.1",
+   "tags": [],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'ConvertFrom-DataRow.psm1'\nModuleVersion  \u00a0  =  \u00a0  '0.9.2'\n# CompatiblePSEditions = @()\nPowerShellVersion  \u00a0  =  \u00a0  '5.1'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=5.1, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "KMaks.ActiveDirectoryRights",
+   "version": "1.0.1",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": null,
+   "tags": [],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'KMaks.ActiveDirectoryRights.psm1'\nModuleVersion  \u00a0  =  \u00a0  '1.0.1'\n# CompatiblePSEditions = @()\n# PowerShellVersion = ''\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=None, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "NamedLocation",
+   "version": "0.2",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": null,
+   "tags": [],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'NamedLocation.psm1'\nModuleVersion  \u00a0  =  \u00a0  '0.2'\n# CompatiblePSEditions = @()\n# PowerShellVersion = ''\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=None, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "VMware.VimAutomation.WorkloadManagement",
+   "version": "13.5.2.25952617",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": "5.1",
+   "tags": [],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'VMware.VimAutomation.WorkloadManagement.psm1'\nModuleVersion  \u00a0  =  \u00a0  '13.5.2.25952617'\nPowerShellVersion  \u00a0  =  \u00a0  '5.1'\n@{  \"ModuleName\"  =  \"VMware.VimAutomation.Vds\"  ;  \"ModuleVersion\"  =  \"13.5.2.25952617\"  }",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=5.1, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "Get-FolderSize",
+   "version": "1.0.1",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": null,
+   "tags": [],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'Get-FolderSize.psm1'\nModuleVersion  \u00a0  =  \u00a0  '1.0.1'\n# CompatiblePSEditions = @()\n# PowerShellVersion = ''\n# Modules \u00e0 importer en tant que modules imbriqu\u00e9s du module sp\u00e9cifi\u00e9 dans RootModule/ModuleToProcess\n# Donn\u00e9es priv\u00e9es \u00e0 transmettre au module sp\u00e9cifi\u00e9 dans RootModule/ModuleToProcess. Cela peut \u00e9galement inclure une table de hachage PSData avec des m\u00e9tadonn\u00e9es de modules suppl\u00e9mentaires utilis\u00e9es par PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=None, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "ccicodefetcher",
+   "version": "0.2.57",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": null,
+   "tags": [],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'ccicodefetcher.psm1'\nModuleVersion  \u00a0  =  \u00a0  '0.2.57'\n# CompatiblePSEditions = @()\n# PowerShellVersion = ''\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=None, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "SqlServerPatcher",
+   "version": "0.1.1",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": "5.0",
+   "tags": [],
+   "excerpt": "ModuleVersion  \u00a0  =  \u00a0  '0.1.1'\nPowerShellVersion  \u00a0  =  \u00a0  '5.0'\nRootModule  \u00a0  =  \u00a0  'SqlServerPatcher.psm1'",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=5.0, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "AzureAutomationTools.PackageManagement",
+   "version": "0.6",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": null,
+   "tags": [],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  '.\\AzureAutomationTools.PackageManagement.psm1'\nModuleVersion  \u00a0  =  \u00a0  '0.6'\n# CompatiblePSEditions = @()\n# PowerShellVersion = ''\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=None, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "GetFirmwareBIOSorUEFI",
+   "version": "1.1",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": "2.0",
+   "tags": [],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'GetFirmwareBIOSorUEFI'\nModuleVersion  \u00a0  =  \u00a0  '1.1'\nPowerShellVersion  \u00a0  =  \u00a0  '2.0'\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=2.0, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "AutopilotOOBE",
+   "version": "24.1.29.1",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": "5.0",
+   "tags": [],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'AutopilotOOBE.psm1'\nModuleVersion  \u00a0  =  \u00a0  '24.1.29.1'\n# CompatiblePSEditions = @()\nPowerShellVersion  \u00a0  =  \u00a0  '5.0'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=5.0, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "MSIgnite2016_PSV5Unplugged",
+   "version": "1.0.2",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": "5.0",
+   "tags": [],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'MSIgnite2016_PSV5Unplugged.psm1'\nModuleVersion  \u00a0  =  \u00a0  '1.0.2'\n# CompatiblePSEditions = @()\nPowerShellVersion  \u00a0  =  \u00a0  '5.0'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=5.0, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "AzureRM.Media",
+   "version": "0.10.5",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": "5.0",
+   "tags": [],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'AzureRM.Media.psm1'\nModuleVersion  \u00a0  =  \u00a0  '0.10.5'\n# CompatiblePSEditions = @()\nPowerShellVersion  \u00a0  =  \u00a0  '5.0'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=5.0, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "DosInstallUtilities.Azure",
+   "version": "2.15",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": "5.0",
+   "tags": [],
+   "excerpt": "# RootModule = ''\nModuleVersion  \u00a0  =  \u00a0  '2.15'\n# CompatiblePSEditions = @()\nPowerShellVersion  \u00a0  =  \u00a0  '5.0'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=5.0, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "Get-Ip",
+   "version": "1.0.2",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": null,
+   "tags": [],
+   "excerpt": "ModuleVersion  \u00a0  =  \u00a0  '1.0.2'\nRootModule  \u00a0  =  \u00a0  'Get-Ip.psm1'",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=None, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "SGMailer",
+   "version": "1.0.0.11",
+   "leaf": "unresolved",
+   "compatible": [],
+   "powershell_version": "5.1",
+   "tags": [],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'SGMailer.psm1'\nModuleVersion  \u00a0  =  \u00a0  '1.0.0.11'\n# CompatiblePSEditions = @()\nPowerShellVersion  \u00a0  =  \u00a0  '5.1'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=5.1, edition tags=[] -> unresolved correct."
+  },
+  {
+   "id": "Microsoft.Graph.DeviceManagement.Enrollment",
+   "version": "2.42.0",
+   "leaf": "declared",
+   "compatible": [
+    "Core",
+    "Desktop"
+   ],
+   "powershell_version": "5.1",
+   "tags": [
+    "PSEdition_Core",
+    "PSEdition_Desktop"
+   ],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  './Microsoft.Graph.DeviceManagement.Enrollment.psm1'\nModuleVersion  \u00a0  =  \u00a0  '2.42.0'\nCompatiblePSEditions  \u00a0  =  \u00a0  'Core'  ,  \u00a0  'Desktop'\nPowerShellVersion  \u00a0  =  \u00a0  '5.1'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=['Core', 'Desktop'], psv=5.1, edition tags=['PSEdition_Core', 'PSEdition_Desktop'] -> declared correct."
+  },
+  {
+   "id": "Documentarian",
+   "version": "0.0.4",
+   "leaf": "declared",
+   "compatible": [
+    "Core"
+   ],
+   "powershell_version": "7.2",
+   "tags": [
+    "PSEdition_Core"
+   ],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'Documentarian.psm1'\nModuleVersion  \u00a0  =  \u00a0  '0.0.4'\nCompatiblePSEditions  \u00a0  =  \u00a0  'Core'\nPowerShellVersion  \u00a0  =  \u00a0  '7.2'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=['Core'], psv=7.2, edition tags=['PSEdition_Core'] -> declared correct."
+  },
+  {
+   "id": "AWS.Tools.CleanRooms",
+   "version": "5.0.365",
+   "leaf": "declared",
+   "compatible": [
+    "Core",
+    "Desktop"
+   ],
+   "powershell_version": "5.1",
+   "tags": [
+    "PSEdition_Desktop",
+    "PSEdition_Core"
+   ],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'AWS.Tools.CleanRooms.dll'\nCompatiblePSEditions  \u00a0  =  \u00a0  @(  'Core'  ,  \u00a0  'Desktop'  )\nModuleVersion  \u00a0  =  \u00a0  '5.0.365'\nPowerShellVersion  \u00a0  =  \u00a0  '5.1'",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=['Core', 'Desktop'], psv=5.1, edition tags=['PSEdition_Desktop', 'PSEdition_Core'] -> declared correct."
+  },
+  {
+   "id": "GitlabCli",
+   "version": "1.175.0",
+   "leaf": "declared",
+   "compatible": [
+    "Core",
+    "Desktop"
+   ],
+   "powershell_version": "7.1",
+   "tags": [
+    "PSEdition_Desktop",
+    "PSEdition_Core"
+   ],
+   "excerpt": "ModuleVersion  \u00a0  =  \u00a0  '1.175.0'\nPowerShellVersion  \u00a0  =  \u00a0  '7.1'\nCompatiblePSEditions  \u00a0  =  \u00a0  @(  'Core'  ,  \u00a0  'Desktop'  )",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=['Core', 'Desktop'], psv=7.1, edition tags=['PSEdition_Desktop', 'PSEdition_Core'] -> declared correct."
+  },
+  {
+   "id": "OCI.PSModules.Psql",
+   "version": "153.0.0",
+   "leaf": "declared",
+   "compatible": [
+    "Core"
+   ],
+   "powershell_version": "6.0",
+   "tags": [
+    "PSEdition_Core"
+   ],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'assemblies/OCI.PSModules.Psql.dll'\nModuleVersion  \u00a0  =  \u00a0  '153.0.0'\nCompatiblePSEditions  \u00a0  =  \u00a0  'Core'\nPowerShellVersion  \u00a0  =  \u00a0  '6.0'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=['Core'], psv=6.0, edition tags=['PSEdition_Core'] -> declared correct."
+  },
+  {
+   "id": "Az.DnsResolver",
+   "version": "2.0.0",
+   "leaf": "declared",
+   "compatible": [
+    "Core",
+    "Desktop"
+   ],
+   "powershell_version": "5.1",
+   "tags": [
+    "PSEdition_Core",
+    "PSEdition_Desktop"
+   ],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'Az.DnsResolver.psm1'\nModuleVersion  \u00a0  =  \u00a0  '2.0.0'\nCompatiblePSEditions  \u00a0  =  \u00a0  'Core'  ,  \u00a0  'Desktop'\nPowerShellVersion  \u00a0  =  \u00a0  '5.1'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\nModuleList  \u00a0  =  \u00a0  @(  @{  ModuleName  \u00a0  =  \u00a0  'Az.Accounts'  ;  \u00a0  ModuleVersion  \u00a0  =  \u00a0  '5.5.0'  ;  \u00a0  }  )\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=['Core', 'Desktop'], psv=5.1, edition tags=['PSEdition_Core', 'PSEdition_Desktop'] -> declared correct."
+  },
+  {
+   "id": "AWS.Tools.KeyspacesStreams",
+   "version": "5.0.365",
+   "leaf": "declared",
+   "compatible": [
+    "Core",
+    "Desktop"
+   ],
+   "powershell_version": "5.1",
+   "tags": [
+    "PSEdition_Desktop",
+    "PSEdition_Core"
+   ],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'AWS.Tools.KeyspacesStreams.dll'\nCompatiblePSEditions  \u00a0  =  \u00a0  @(  'Core'  ,  \u00a0  'Desktop'  )\nModuleVersion  \u00a0  =  \u00a0  '5.0.365'\nPowerShellVersion  \u00a0  =  \u00a0  '5.1'",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=['Core', 'Desktop'], psv=5.1, edition tags=['PSEdition_Desktop', 'PSEdition_Core'] -> declared correct."
+  },
+  {
+   "id": "Az.Marketplace",
+   "version": "1.0.0",
+   "leaf": "declared",
+   "compatible": [
+    "Core",
+    "Desktop"
+   ],
+   "powershell_version": "5.1",
+   "tags": [
+    "PSEdition_Core",
+    "PSEdition_Desktop"
+   ],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'Az.Marketplace.psm1'\nModuleVersion  \u00a0  =  \u00a0  '1.0.0'\nCompatiblePSEditions  \u00a0  =  \u00a0  'Core'  ,  \u00a0  'Desktop'\nPowerShellVersion  \u00a0  =  \u00a0  '5.1'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\nModuleList  \u00a0  =  \u00a0  @(  @{  ModuleName  \u00a0  =  \u00a0  'Az.Accounts'  ;  \u00a0  ModuleVersion  \u00a0  =  \u00a0  '5.5.4'  ;  \u00a0  }  )\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=['Core', 'Desktop'], psv=5.1, edition tags=['PSEdition_Core', 'PSEdition_Desktop'] -> declared correct."
+  },
+  {
+   "id": "Az.SpringCloud",
+   "version": "0.4.0",
+   "leaf": "declared",
+   "compatible": [
+    "Core",
+    "Desktop"
+   ],
+   "powershell_version": "5.1",
+   "tags": [
+    "PSEdition_Core",
+    "PSEdition_Desktop"
+   ],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'Az.SpringCloud.psm1'\nModuleVersion  \u00a0  =  \u00a0  '0.4.0'\nCompatiblePSEditions  \u00a0  =  \u00a0  'Core'  ,  \u00a0  'Desktop'\nPowerShellVersion  \u00a0  =  \u00a0  '5.1'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\nModuleList  \u00a0  =  \u00a0  @(  @{  ModuleName  \u00a0  =  \u00a0  'Az.Accounts'  ;  \u00a0  ModuleVersion  \u00a0  =  \u00a0  '4.2.0'  ;  \u00a0  }  )\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=['Core', 'Desktop'], psv=5.1, edition tags=['PSEdition_Core', 'PSEdition_Desktop'] -> declared correct."
+  },
+  {
+   "id": "AWS.Tools.EKS",
+   "version": "5.0.365",
+   "leaf": "declared",
+   "compatible": [
+    "Core",
+    "Desktop"
+   ],
+   "powershell_version": "5.1",
+   "tags": [
+    "PSEdition_Desktop",
+    "PSEdition_Core"
+   ],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'AWS.Tools.EKS.dll'\nCompatiblePSEditions  \u00a0  =  \u00a0  @(  'Core'  ,  \u00a0  'Desktop'  )\nModuleVersion  \u00a0  =  \u00a0  '5.0.365'\nPowerShellVersion  \u00a0  =  \u00a0  '5.1'",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=['Core', 'Desktop'], psv=5.1, edition tags=['PSEdition_Desktop', 'PSEdition_Core'] -> declared correct."
+  },
+  {
+   "id": "PureStorage.FlashArray.VMware",
+   "version": "2.2.1.3",
+   "leaf": "declared",
+   "compatible": [
+    "Core",
+    "Desktop"
+   ],
+   "powershell_version": "5.1",
+   "tags": [
+    "PSEdition_Desktop",
+    "PSEdition_Core"
+   ],
+   "excerpt": "CompatiblePSEditions  \u00a0  =  \u00a0  @(  'Desktop'  ,  \u00a0  'Core'  )\nRootModule  \u00a0  =  \u00a0  ''\nModuleVersion  \u00a0  =  \u00a0  '2.2.1.3'\nPowerShellVersion  \u00a0  =  \u00a0  '5.1'\n@{  \"ModuleName\"  =  \"PureStoragePowerShellSDK\"  ;  \"ModuleVersion\"  =  \"1.19.37.0\"  }\n@{  \"ModuleName\"  =  \"PureStorage.FlashArray.VMware.VMFS\"  ;  \"ModuleVersion\"  =  \"2.0.0.2\"  }\n@{  \"ModuleName\"  =  \"PureStorage.FlashArray.VMware.RDM\"  ;  \"ModuleVersion\"  =  \"2.0.1.1\"  }\n@{  \"ModuleName\"  =  \"PureStorage.FlashArray.VMware.Configuration\"  ;  \"ModuleVersion\"  =  \"2.0.0.3\"  }\n@{  \"ModuleName\"  =  \"PureStorage.FlashArray.VMware.Vvol\"  ;  \"ModuleVersion\"  =  \"2.0.1.1\"  }\n@{  \"ModuleName\"  =  \"PureStorage.FlashArray.VMware.Software\"  ;  \"ModuleVersion\"  =  \"2.0.0.3\"  }\n@{  \"ModuleName\"  =  \"PureStorage.FlashArray.VMware.VCF\"  ;  \"ModuleVersion\"  =  \"2.0.0.3\"  }\n@{  \"ModuleName\"  =  \"PureStorage.FlashArray.VMware.Vvol.Replication\"  ;  \"ModuleVersion\"  =  \"1.0.0.2\"  }\n@{  \"ModuleName\"  =  \"PureStorage.FlashArray.VMware.Vvol.SPBM\"  ;  \"ModuleVersion\"  =  \"1.0.0.2\"  }\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=['Core', 'Desktop'], psv=5.1, edition tags=['PSEdition_Desktop', 'PSEdition_Core'] -> declared correct."
+  },
+  {
+   "id": "K.PSGallery.Smartagr",
+   "version": "0.1.62",
+   "leaf": "declared",
+   "compatible": [
+    "Core",
+    "Desktop"
+   ],
+   "powershell_version": "7.0",
+   "tags": [
+    "PSEdition_Desktop",
+    "PSEdition_Core"
+   ],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'K.PSGallery.Smartagr.psm1'\nModuleVersion  \u00a0  =  \u00a0  '0.1.62'\nCompatiblePSEditions  \u00a0  =  \u00a0  @(  'Desktop'  ,  \u00a0  'Core'  )\nPowerShellVersion  \u00a0  =  \u00a0  '7.0'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=['Core', 'Desktop'], psv=7.0, edition tags=['PSEdition_Desktop', 'PSEdition_Core'] -> declared correct."
+  },
+  {
+   "id": "OCI.PSModules.Redis",
+   "version": "153.0.0",
+   "leaf": "declared",
+   "compatible": [
+    "Core"
+   ],
+   "powershell_version": "6.0",
+   "tags": [
+    "PSEdition_Core"
+   ],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'assemblies/OCI.PSModules.Redis.dll'\nModuleVersion  \u00a0  =  \u00a0  '153.0.0'\nCompatiblePSEditions  \u00a0  =  \u00a0  'Core'\nPowerShellVersion  \u00a0  =  \u00a0  '6.0'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=['Core'], psv=6.0, edition tags=['PSEdition_Core'] -> declared correct."
+  },
+  {
+   "id": "AWS.Tools.ChimeSDKMediaPipelines",
+   "version": "5.0.365",
+   "leaf": "declared",
+   "compatible": [
+    "Core",
+    "Desktop"
+   ],
+   "powershell_version": "5.1",
+   "tags": [
+    "PSEdition_Desktop",
+    "PSEdition_Core"
+   ],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'AWS.Tools.ChimeSDKMediaPipelines.dll'\nCompatiblePSEditions  \u00a0  =  \u00a0  @(  'Core'  ,  \u00a0  'Desktop'  )\nModuleVersion  \u00a0  =  \u00a0  '5.0.365'\nPowerShellVersion  \u00a0  =  \u00a0  '5.1'",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=['Core', 'Desktop'], psv=5.1, edition tags=['PSEdition_Desktop', 'PSEdition_Core'] -> declared correct."
+  },
+  {
+   "id": "PureStorage.FlashArray.VMware.Configuration",
+   "version": "2.0.0.3",
+   "leaf": "declared",
+   "compatible": [
+    "Core",
+    "Desktop"
+   ],
+   "powershell_version": "5.1",
+   "tags": [
+    "PSEdition_Desktop",
+    "PSEdition_Core"
+   ],
+   "excerpt": "CompatiblePSEditions  \u00a0  =  \u00a0  @(  'Desktop'  ,  \u00a0  'Core'  )\nRootModule  \u00a0  =  \u00a0  'PureStorage.FlashArray.VMware.Configuration.psm1'\nModuleVersion  \u00a0  =  \u00a0  '2.0.0.3'\nPowerShellVersion  \u00a0  =  \u00a0  '5.1'\n@{  \"ModuleName\"  =  \"PureStoragePowerShellSDK\"  ;  \"ModuleVersion\"  =  \"1.19.37.0\"  }\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=['Core', 'Desktop'], psv=5.1, edition tags=['PSEdition_Desktop', 'PSEdition_Core'] -> declared correct."
+  },
+  {
+   "id": "BitTitan.Runbooks.MicrosoftTeams",
+   "version": "0.1.5",
+   "leaf": "declared",
+   "compatible": [
+    "Desktop"
+   ],
+   "powershell_version": "5.1",
+   "tags": [
+    "PSEdition_Desktop"
+   ],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'BitTitan.Runbooks.MicrosoftTeams.psm1'\nModuleVersion  \u00a0  =  \u00a0  '0.1.5'\nCompatiblePSEditions  \u00a0  =  \u00a0  @(\nPowerShellVersion  \u00a0  =  \u00a0  '5.1'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=['Desktop'], psv=5.1, edition tags=['PSEdition_Desktop'] -> declared correct."
+  },
+  {
+   "id": "AutopilotQuick",
+   "version": "2.0.0",
+   "leaf": "declared",
+   "compatible": [
+    "Desktop"
+   ],
+   "powershell_version": "5.1",
+   "tags": [
+    "PSEdition_Desktop"
+   ],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'AutopilotQuick.psm1'\nModuleVersion  \u00a0  =  \u00a0  '2.0.0'\nCompatiblePSEditions  \u00a0  =  \u00a0  @(  \"Desktop\"  )\nPowerShellVersion  \u00a0  =  \u00a0  '5.1'\nRequiredModules  \u00a0  =  \u00a0  @(  @{  \u00a0  ModuleName  \u00a0  =  \u00a0  'WebfileCacher'  ;  \u00a0  ModuleVersion  \u00a0  =  \u00a0  '1.2.1'  \u00a0  }  ,  \u00a0  @{  \u00a0  ModuleName  \u00a0  =  \u00a0  'OSD'  ;  \u00a0  RequiredVersion  \u00a0  =  \u00a0  '26.4.23.1'  \u00a0  }  )\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=['Desktop'], psv=5.1, edition tags=['PSEdition_Desktop'] -> declared correct."
+  },
+  {
+   "id": "Az.DeviceRegistry",
+   "version": "1.0.0",
+   "leaf": "declared",
+   "compatible": [
+    "Core",
+    "Desktop"
+   ],
+   "powershell_version": "5.1",
+   "tags": [
+    "PSEdition_Core",
+    "PSEdition_Desktop"
+   ],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'Az.DeviceRegistry.psm1'\nModuleVersion  \u00a0  =  \u00a0  '1.0.0'\nCompatiblePSEditions  \u00a0  =  \u00a0  'Core'  ,  \u00a0  'Desktop'\nPowerShellVersion  \u00a0  =  \u00a0  '5.1'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\nModuleList  \u00a0  =  \u00a0  @(  @{  ModuleName  \u00a0  =  \u00a0  'Az.Accounts'  ;  \u00a0  ModuleVersion  \u00a0  =  \u00a0  '5.3.0'  ;  \u00a0  }  )\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=['Core', 'Desktop'], psv=5.1, edition tags=['PSEdition_Core', 'PSEdition_Desktop'] -> declared correct."
+  },
+  {
+   "id": "OCI.PSModules.Aianomalydetection",
+   "version": "113.0.0",
+   "leaf": "declared",
+   "compatible": [
+    "Core"
+   ],
+   "powershell_version": "6.0",
+   "tags": [
+    "PSEdition_Core"
+   ],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'assemblies/OCI.PSModules.Aianomalydetection.dll'\nModuleVersion  \u00a0  =  \u00a0  '113.0.0'\nCompatiblePSEditions  \u00a0  =  \u00a0  'Core'\nPowerShellVersion  \u00a0  =  \u00a0  '6.0'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=['Core'], psv=6.0, edition tags=['PSEdition_Core'] -> declared correct."
+  },
+  {
+   "id": "PoshNotify",
+   "version": "0.1.3",
+   "leaf": "declared",
+   "compatible": [
+    "Core",
+    "Desktop"
+   ],
+   "powershell_version": "5.1",
+   "tags": [
+    "PSEdition_Desktop",
+    "PSEdition_Core"
+   ],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  './PoshNotify.psm1'\nModuleVersion  \u00a0  =  \u00a0  '0.1.3'\nCompatiblePSEditions  \u00a0  =  \u00a0  @(  'Desktop'  ,  \u00a0  'Core'  )\nPowerShellVersion  \u00a0  =  \u00a0  '5.1'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=['Core', 'Desktop'], psv=5.1, edition tags=['PSEdition_Desktop', 'PSEdition_Core'] -> declared correct."
+  },
+  {
+   "id": "CompatPowerShellGet",
+   "version": "0.0.4",
+   "leaf": "tag_only",
+   "compatible": [],
+   "powershell_version": "3.0",
+   "tags": [
+    "PSEdition_Desktop",
+    "PSEdition_Core"
+   ],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'CompatPowerShellGet.psm1'\nModuleVersion  \u00a0  =  \u00a0  '0.0.4'\nPowerShellVersion  \u00a0  =  \u00a0  '3.0'",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=3.0, edition tags=['PSEdition_Desktop', 'PSEdition_Core'] -> tag_only correct."
+  },
+  {
+   "id": "MicrosoftMvp",
+   "version": "0.0.4",
+   "leaf": "tag_only",
+   "compatible": [],
+   "powershell_version": "7.2",
+   "tags": [
+    "PSEdition_Core"
+   ],
+   "excerpt": "RootModule  \u00a0\u00a0\u00a0\u00a0  =  \u00a0  'MicrosoftMvp.psm1'\nModuleVersion  \u00a0  =  \u00a0  '0.0.4'\n# CompatiblePSEditions = @()\nPowerShellVersion  \u00a0  =  \u00a0  '7.2'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=7.2, edition tags=['PSEdition_Core'] -> tag_only correct."
+  },
+  {
+   "id": "PSOpenAD",
+   "version": "0.7.0",
+   "leaf": "tag_only",
+   "compatible": [],
+   "powershell_version": "7.4",
+   "tags": [
+    "PSEdition_Core"
+   ],
+   "excerpt": "RootModule  \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0  =  \u00a0  'PSOpenAD.psm1'\nModuleVersion  \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0  =  \u00a0  '0.7.0'\n# CompatiblePSEditions = @()\nPowerShellVersion  \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0  =  \u00a0  '7.4'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=7.4, edition tags=['PSEdition_Core'] -> tag_only correct."
+  },
+  {
+   "id": "asa.unittest",
+   "version": "1.1.0",
+   "leaf": "tag_only",
+   "compatible": [],
+   "powershell_version": "5.1",
+   "tags": [
+    "PSEdition_Desktop"
+   ],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'asa.unittest.psm1'\nModuleVersion  \u00a0  =  \u00a0  '1.1.0'\n# CompatiblePSEditions = @()\nPowerShellVersion  \u00a0  =  \u00a0  '5.1'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=5.1, edition tags=['PSEdition_Desktop'] -> tag_only correct."
+  },
+  {
+   "id": "PSSPI",
+   "version": "0.5.0",
+   "leaf": "tag_only",
+   "compatible": [],
+   "powershell_version": "7.0",
+   "tags": [
+    "PSEdition_Core"
+   ],
+   "excerpt": "RootModule  \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0  =  \u00a0  'bin/netcoreapp3.1/PSSPI.dll'\nModuleVersion  \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0  =  \u00a0  '0.5.0'\n# CompatiblePSEditions = @()\nPowerShellVersion  \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0  =  \u00a0  '7.0'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=7.0, edition tags=['PSEdition_Core'] -> tag_only correct."
+  },
+  {
+   "id": "PSGSuite",
+   "version": "2.36.4",
+   "leaf": "tag_only",
+   "compatible": [],
+   "powershell_version": "4.0",
+   "tags": [
+    "PSEdition_Core",
+    "PSEdition_Desktop"
+   ],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'PSGSuite.psm1'\nModuleVersion  \u00a0  =  \u00a0  '2.36.4'\n# CompatiblePSEditions = @()\nPowerShellVersion  \u00a0  =  \u00a0  '4.0'\nRequiredModules  \u00a0  =  \u00a0  @(  @{  ModuleName  \u00a0  =  \u00a0  'Configuration'  ;  \u00a0  ModuleVersion  \u00a0  =  \u00a0  '1.3.1'  ;  \u00a0  }  )\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n'Compare-ModuleVersion'  ,  \u00a0  'Confirm-GSCourseInvitation'  ,\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=4.0, edition tags=['PSEdition_Core', 'PSEdition_Desktop'] -> tag_only correct."
+  },
+  {
+   "id": "PSP-Inventory",
+   "version": "1.0.8",
+   "leaf": "tag_only",
+   "compatible": [],
+   "powershell_version": null,
+   "tags": [
+    "PSEdition_Desktop"
+   ],
+   "excerpt": "RootModule  \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0  =  \u00a0  'PSP-Inventory.psm1'\nModuleVersion  \u00a0\u00a0\u00a0\u00a0\u00a0  =  \u00a0  '1.0.8'\n# CompatiblePSEditions = @()\n# PowerShellVersion = ''\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=None, edition tags=['PSEdition_Desktop'] -> tag_only correct."
+  },
+  {
+   "id": "EncryptCredential",
+   "version": "0.4.2",
+   "leaf": "tag_only",
+   "compatible": [],
+   "powershell_version": "5.1",
+   "tags": [
+    "PSEdition_Desktop",
+    "PSEdition_Core"
+   ],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'EncryptCredential.psm1'\nModuleVersion  \u00a0  =  \u00a0  '0.4.2'\n# CompatiblePSEditions = @()\nPowerShellVersion  \u00a0  =  \u00a0  '5.1'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=5.1, edition tags=['PSEdition_Desktop', 'PSEdition_Core'] -> tag_only correct."
+  },
+  {
+   "id": "PowerFGT",
+   "version": "0.10.1",
+   "leaf": "tag_only",
+   "compatible": [],
+   "powershell_version": "3.0",
+   "tags": [
+    "PSEdition_Core",
+    "PSEdition_Desktop"
+   ],
+   "excerpt": "RootModule  \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0  =  \u00a0  'PowerFGT.psm1'\nModuleVersion  \u00a0\u00a0\u00a0\u00a0\u00a0  =  \u00a0  '0.10.1'\n#CompatiblePSEditions = @('Desktop', 'Core')\nPowerShellVersion  \u00a0  =  \u00a0  '3.0'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=3.0, edition tags=['PSEdition_Core', 'PSEdition_Desktop'] -> tag_only correct."
+  },
+  {
+   "id": "PoShLog.Sinks.Http",
+   "version": "1.0.1",
+   "leaf": "tag_only",
+   "compatible": [],
+   "powershell_version": "5.1",
+   "tags": [
+    "PSEdition_Desktop",
+    "PSEdition_Core"
+   ],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'PoShLog.Sinks.Http.psm1'\nModuleVersion  \u00a0  =  \u00a0  '1.0.1'\n# CompatiblePSEditions = @()\nPowerShellVersion  \u00a0  =  \u00a0  '5.1'\nRequiredModules  \u00a0  =  \u00a0  @(  @{  ModuleName  \u00a0  =  \u00a0  'PoShLog'  ;  \u00a0  GUID  \u00a0  =  \u00a0  '6eabf344-4f00-4cc0-95d4-d3bef503e165'  ;  \u00a0  ModuleVersion  \u00a0  =  \u00a0  '2.0.0'  ;  \u00a0  }  )\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=5.1, edition tags=['PSEdition_Desktop', 'PSEdition_Core'] -> tag_only correct."
+  },
+  {
+   "id": "PowerShell.FileTransformations",
+   "version": "1.4",
+   "leaf": "floor_only",
+   "compatible": [],
+   "powershell_version": "6.0",
+   "tags": [],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'PowerShell.FileTransformations.dll'\nModuleVersion  \u00a0  =  \u00a0  '1.4'\n# CompatiblePSEditions = @()\nPowerShellVersion  \u00a0  =  \u00a0  '6.0'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=6.0, edition tags=[] -> floor_only correct."
+  },
+  {
+   "id": "PureStorage.AzureNative.Tools",
+   "version": "1.0.218",
+   "leaf": "floor_only",
+   "compatible": [],
+   "powershell_version": "7.4",
+   "tags": [],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'PureStorage.AzureNative.Tools.psm1'\nModuleVersion  \u00a0  =  \u00a0  '1.0.218'\n# CompatiblePSEditions = @()\nPowerShellVersion  \u00a0  =  \u00a0  '7.4'\n@{  \u00a0  \"ModuleName\"  \u00a0  =  \u00a0  \"Microsoft.AVS.Management\"  ;  \u00a0  \"ModuleVersion\"  \u00a0  =  \u00a0  \"7.0.170\"  \u00a0  }\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=7.4, edition tags=[] -> floor_only correct."
+  },
+  {
+   "id": "HPEOneView.850",
+   "version": "8.50.3667.2043",
+   "leaf": "floor_only",
+   "compatible": [],
+   "powershell_version": "7.0",
+   "tags": [],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'HPEOneView.850.psm1'\nModuleVersion  \u00a0  =  \u00a0  '8.50.3667.2043'\n# CompatiblePSEditions = @()\nPowerShellVersion  \u00a0  =  \u00a0  '7.0'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=7.0, edition tags=[] -> floor_only correct."
+  },
+  {
+   "id": "quickpath",
+   "version": "0.17.0",
+   "leaf": "floor_only",
+   "compatible": [],
+   "powershell_version": "7.0",
+   "tags": [],
+   "excerpt": "RootModule  \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0  =  \u00a0  'quickpath.psm1'\nModuleVersion  \u00a0  =  \u00a0  '0.17.0'\nPowerShellVersion  \u00a0  =  \u00a0  '7.0'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=7.0, edition tags=[] -> floor_only correct."
+  },
+  {
+   "id": "NN.HpWarranty",
+   "version": "0.0.2",
+   "leaf": "floor_only",
+   "compatible": [],
+   "powershell_version": "7.2",
+   "tags": [],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'NN.HpWarranty.psm1'\nModuleVersion  \u00a0  =  \u00a0  '0.0.2'\n# CompatiblePSEditions = @()\nPowerShellVersion  \u00a0  =  \u00a0  '7.2'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=7.2, edition tags=[] -> floor_only correct."
+  },
+  {
+   "id": "ecc-tool",
+   "version": "0.1.33",
+   "leaf": "floor_only",
+   "compatible": [],
+   "powershell_version": "7.0",
+   "tags": [],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'ecc-tool.psm1'\nModuleVersion  \u00a0  =  \u00a0  '0.1.33'\n# CompatiblePSEditions = @()\nPowerShellVersion  \u00a0  =  \u00a0  '7.0'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=7.0, edition tags=[] -> floor_only correct."
+  },
+  {
+   "id": "PowerDir.GetPowerDir",
+   "version": "0.3.4",
+   "leaf": "floor_only",
+   "compatible": [],
+   "powershell_version": "7.2",
+   "tags": [],
+   "excerpt": "RootModule  \u00a0  =  \u00a0  'PowerDir.dll'\nModuleVersion  \u00a0  =  \u00a0  '0.3.4'\n# CompatiblePSEditions = @()\nPowerShellVersion  \u00a0  =  \u00a0  '7.2'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=7.2, edition tags=[] -> floor_only correct."
+  },
+  {
+   "id": "TagLibCli",
+   "version": "0.0.2",
+   "leaf": "floor_only",
+   "compatible": [],
+   "powershell_version": "7.1",
+   "tags": [],
+   "excerpt": "ModuleVersion  \u00a0  =  \u00a0  '0.0.2'\nPowerShellVersion  \u00a0  =  \u00a0  '7.1'",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=7.1, edition tags=[] -> floor_only correct."
+  },
+  {
+   "id": "NetApp.CBS.AVS",
+   "version": "1.0.51",
+   "leaf": "floor_only",
+   "compatible": [],
+   "powershell_version": "7.4",
+   "tags": [],
+   "excerpt": "RootModule  \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0  =  \u00a0  'NetApp.CBS.AVS.psm1'\nModuleVersion  \u00a0\u00a0\u00a0\u00a0\u00a0  =  \u00a0  '1.0.51'\n# CompatiblePSEditions = @()\nPowerShellVersion  \u00a0  =  \u00a0  '7.4'\n# Modules to import as nested modules of the module specified in RootModule/ModuleToProcess\n# Private data to pass to the module specified in RootModule/ModuleToProcess. This may also contain a PSData hashtable with additional module metadata used by PowerShell.",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=7.4, edition tags=[] -> floor_only correct."
+  },
+  {
+   "id": "Metro.AI",
+   "version": "2.0.0",
+   "leaf": "floor_only",
+   "compatible": [],
+   "powershell_version": "7.0",
+   "tags": [],
+   "excerpt": "RootModule  \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0  =  \u00a0  'Metro.AI.psm1'\nModuleVersion  \u00a0\u00a0\u00a0\u00a0\u00a0  =  \u00a0  '2.0.0'\nPowerShellVersion  \u00a0  =  \u00a0  '7.0'\nModuleVersion  \u00a0  =  \u00a0  '5.1.0'",
+   "agree": true,
+   "note": "Hand-read excerpt: compat=absent/commented-empty, psv=7.0, edition tags=[] -> floor_only correct."
+  }
+ ]
+}

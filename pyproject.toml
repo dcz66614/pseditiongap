@@ -1,0 +1,12 @@
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+[project]
+name="ps-edition-gap"
+version="0.1.0"
+description="Audit PowerShell Gallery edition declaration gaps"
+requires-python=">=3.9"
+[project.scripts]
+ps-edition-gap="ps_edition_gap.cli:main"
+[tool.setuptools.packages.find]
+where=["src"]

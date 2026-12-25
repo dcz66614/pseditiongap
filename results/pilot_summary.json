@@ -1,0 +1,113 @@
+{
+ "mode": "pilot",
+ "frame_n": 10000,
+ "n": 240,
+ "eligible": 238,
+ "leaf": {
+  "declared": 52,
+  "unresolved": 173,
+  "tag_only": 5,
+  "fetch_error": 2,
+  "floor_only": 8
+ },
+ "headline_k": 173,
+ "headline_unweighted": 0.726890756302521,
+ "headline_weighted": 0.7257575757575758,
+ "headline_ci95_fpc": [
+  0.6730711244749137,
+  0.778444027040238
+ ],
+ "strata": [
+  {
+   "stratum": 0,
+   "k": 13,
+   "n": 22,
+   "rate": 0.5909090909090909
+  },
+  {
+   "stratum": 1,
+   "k": 9,
+   "n": 24,
+   "rate": 0.375
+  },
+  {
+   "stratum": 2,
+   "k": 14,
+   "n": 24,
+   "rate": 0.5833333333333334
+  },
+  {
+   "stratum": 3,
+   "k": 20,
+   "n": 24,
+   "rate": 0.8333333333333334
+  },
+  {
+   "stratum": 4,
+   "k": 22,
+   "n": 24,
+   "rate": 0.9166666666666666
+  },
+  {
+   "stratum": 5,
+   "k": 22,
+   "n": 24,
+   "rate": 0.9166666666666666
+  },
+  {
+   "stratum": 6,
+   "k": 23,
+   "n": 24,
+   "rate": 0.9583333333333334
+  },
+  {
+   "stratum": 7,
+   "k": 17,
+   "n": 24,
+   "rate": 0.7083333333333334
+  },
+  {
+   "stratum": 8,
+   "k": 18,
+   "n": 24,
+   "rate": 0.75
+  },
+  {
+   "stratum": 9,
+   "k": 15,
+   "n": 24,
+   "rate": 0.625
+  }
+ ],
+ "authors_headline": 150,
+ "top_author": [
+  "CData Software Inc.",
+  7
+ ],
+ "excl_top_author_weighted": 0.7227743271221534,
+ "active_k": 21,
+ "active_n": 62,
+ "active_rate": 0.3387096774193548,
+ "track_b_k": 1,
+ "track_b_n": 128,
+ "track_b_rate": 0.0078125,
+ "track_b_unresolved_overlap": 1,
+ "manski": [
+  0.7208333333333333,
+  0.7291666666666666
+ ],
+ "declared_rate": 0.2184873949579832,
+ "tag_rate": 0.23949579831932774,
+ "floor_rate": 0.0546218487394958,
+ "saturated_downloads": 0,
+ "gates": {
+  "frame": true,
+  "eligible": true,
+  "errors": true,
+  "headline": true,
+  "authors": true,
+  "excl_top": true,
+  "active": true
+ },
+ "pilot_pass": true
+}
